@@ -2,20 +2,30 @@
 import Layout from "../layouts/Layout.astro";
 import FilmSign from "../components/FilmSign.astro";
 import films from "../data/films.json";
+import currentOmdbapi from "../data/omdbapi.json";
 
-const OMDB_API_KEY = "ADD_ME";
+const OMDB_API_KEY = "2ad94123";
 const OMDB_API_URL = `https://www.omdbapi.com/?apikey=${OMDB_API_KEY}`;
 
+const currentOmdbapiIDs = currentOmdbapi.map((f) => f.imdbID);
+const missingFilms = films.filter((f) => !currentOmdbapiIDs.includes(f.id));
+
 const omdbapi = await Promise.all(
-  films.map(async (f) => {
+  //films.map(async (f) => {
+  // uncomment line above and comment line below to fetch all films instead of only missing films
+  // uncomment line above and comment line below to fetch all films instead of only missing films
+  // uncomment line above and comment line below to fetch all films instead of only missing films
+  missingFilms.map(async (f) => {
     try {
       throw new Error("comment this error-throwing line");
+      // comment line above to fetch api data
+      // comment line above to fetch api data
       // comment line above to fetch api data
       const res = await fetch(`${OMDB_API_URL}&i=${f.id}`);
       const data = await res.json();
       return data;
     } catch (e) {
-      return { imdbID: f.id, error: e };
+      return { imdbID: f.id, error: e.message };
     }
   }),
 );

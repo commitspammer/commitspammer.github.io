@@ -2,7 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import FilmSign from "../../components/FilmSign.astro";
 import films from "../../data/films.json";
-import imdbapi from "../../data/imdbapi.json";
+import omdbapi from "../../data/omdbapi.json";
 
 export async function getStaticPaths() {
   const filmsSortedByRating = films.sort((a, b) => b.rating - a.rating);
@@ -13,12 +13,15 @@ export async function getStaticPaths() {
   return filmsWatchedThenUnwatched.map((f) => {
     return {
       params: { id: f.id },
-      props: { film: { ...f }, filmImdb: imdbapi.find((r) => r.id === f.id) },
+      props: {
+        film: { ...f },
+        filmOmdb: omdbapi.find((r) => r.imdbID === f.id),
+      },
     };
   });
 }
 
-const { film, filmImdb } = Astro.props;
+const { film, filmOmdb } = Astro.props;
 ---
 
 <Layout>
@@ -32,50 +35,48 @@ const { film, filmImdb } = Astro.props;
           class="bg-amber-100 text-red-950 font-[Limelight] px-4 lg:px-8 py-16"
           style="filter: drop-shadow(0 5px 5px #000)"
         >
-          <h1
-            class="text-2xl lg:text-6xl text-center mb-4 flex items-center justify-center space-x-4"
-          >
+          <h1 class="text-2xl lg:text-6xl text-center mb-4 flex items-center justify-center space-x-4">
             <span>★</span>
-            <span>
-              {film.title}
-            </span>
+            <span>{film.title}</span>
             <span>★</span>
           </h1>
-          <h2 class="lg:text-2xl">
-            Release year: {filmImdb?.startYear}
-          </h2>
-          <h2 class="lg:text-2xl">
-            IMDb Rating: {filmImdb?.rating.aggregateRating} / 10
-          </h2>
-          <p class="lg:text-xl indent-8 mt-8 mx-8">
+          <h2 class="lg:text-2xl">Year: {filmOmdb?.Year}</h2>
+          <h2 class="lg:text-2xl">IMDb: {filmOmdb?.imdbRating} / 10</h2>
+          {filmOmdb?.Ratings.find((e) => e["Source"] === "Rotten Tomatoes") && (
+            <h2 class="lg:text-2xl">
+              Rotten Tomatoes:{" "}
+              {
+                filmOmdb?.Ratings.find(
+                  (e) => e["Source"] === "Rotten Tomatoes",
+                )?.["Value"]
+              }
+            </h2>
+          )}
+          <p class="lg:text-xl indent-8 mt-8 mx-8">"{filmOmdb.Plot}"</p>
+          <!--<p class="lg:text-xl indent-8 mt-8 mx-8">
             The Truman Show is a tear-shedding intrepretation of Plato's
             Allegory of the Cave. Jim Carrey manages to find the perfect blend
             of comedic and serious in his acting. As Truman's sense of reality
             slowly and painfully shatters, the viewer can't help but feel
             themselves in his shoes.
-          </p>
+          </p>-->
         </div>
       </div>
       <div class="flex-1/3 hidden lg:block" transition:animate="slide">
-        {
-          film && (
-            <FilmSign
-              id={film.id}
-              ranking={Astro.url.searchParams.get("r") || undefined}
-              title={film.title}
-              rating={film.rating}
-              watched={film.watched}
-            />
-          )
-        }
+        {film && (
+          <FilmSign
+            id={film.id}
+            ranking={Astro.url.searchParams.get("r") || undefined}
+            title={film.title}
+            rating={film.rating}
+            watched={film.watched}
+          />
+        )}
       </div>
     </div>
   </div>
 </Layout>
-<main
-  class="min-h-screen overflow-hidden p-2 pb-32 md:p-4 md:pt-5 md:pb-64 bg-[url(/red-wall.png)] bg-linear-to-l from-red-900 to-red-500"
->
-</main>
+<main class="min-h-screen overflow-hidden p-2 pb-32 md:p-4 md:pt-5 md:pb-64 bg-[url(/red-wall.png)] bg-linear-to-l from-red-900 to-red-500"></main>
 
 <script is:inline data-astro-rerun>
   var back = document.getElementById("back");

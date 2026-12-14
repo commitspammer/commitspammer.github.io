@@ -6521,32 +6521,6 @@
     "Response": "True"
   },
   {
-    "Title": "Gayniggers from Outer Space",
-    "Year": "2012",
-    "Rated": "N/A",
-    "Released": "11 Mar 2012",
-    "Season": "2",
-    "Episode": "12",
-    "Runtime": "14 min",
-    "Genre": "Comedy, Horror",
-    "Director": "Jerrica Benton",
-    "Writer": "Jerrica Benton",
-    "Actors": "Jerrica Benton, Daren Jackson",
-    "Plot": "N/A",
-    "Language": "N/A",
-    "Country": "N/A",
-    "Awards": "N/A",
-    "Poster": "N/A",
-    "Ratings": [],
-    "Metascore": "N/A",
-    "imdbRating": "N/A",
-    "imdbVotes": "N/A",
-    "imdbID": "tt2222259",
-    "seriesID": "tt2195067",
-    "Type": "episode",
-    "Response": "True"
-  },
-  {
     "Title": "The American Society of Magical Negroes",
     "Year": "2024",
     "Rated": "PG-13",
@@ -9488,6 +9462,126 @@
     "Type": "movie",
     "DVD": "N/A",
     "BoxOffice": "$53,401,527",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  {
+    "Title": "Buddy",
+    "Year": "2026",
+    "Rated": "R",
+    "Released": "28 Aug 2026",
+    "Runtime": "96 min",
+    "Genre": "Fantasy, Horror, Thriller",
+    "Director": "Casper Kelly",
+    "Writer": "Casper Kelly, Jamie King",
+    "Actors": "Cristin Milioti, Delaney Quinn, Topher Grace",
+    "Plot": "A brave girl and her friends must escape a kids television show.",
+    "Language": "English",
+    "Country": "Israel, United States",
+    "Awards": "2 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMWRkNWJhNjYtY2FkZC00YjFlLWFjMjUtZGFhMjc5MGYyODE4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "6.6/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "89%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "67/100"
+      }
+    ],
+    "Metascore": "67",
+    "imdbRating": "6.6",
+    "imdbVotes": "25,548",
+    "imdbID": "tt37281055",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$26,976,839",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  {
+    "Title": "Wildwood",
+    "Year": "2026",
+    "Rated": "PG-13",
+    "Released": "23 Oct 2026",
+    "Runtime": "130 min",
+    "Genre": "Animation, Adventure, Fantasy",
+    "Director": "Travis Knight",
+    "Writer": "Chris Butler, Colin Meloy, Carson Ellis",
+    "Actors": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan",
+    "Plot": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
+    "Language": "English",
+    "Country": "United States, United Kingdom, Canada",
+    "Awards": "1 win total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.7/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "97%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "88/100"
+      }
+    ],
+    "Metascore": "88",
+    "imdbRating": "8.7",
+    "imdbVotes": "15,186",
+    "imdbID": "tt2056785",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$25,896,210",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+  },
+  {
+    "Title": "Sin City",
+    "Year": "2005",
+    "Rated": "R",
+    "Released": "01 Apr 2005",
+    "Runtime": "124 min",
+    "Genre": "Crime, Thriller",
+    "Director": "Frank Miller, Robert Rodriguez",
+    "Writer": "Frank Miller, Robert Rodriguez",
+    "Actors": "Mickey Rourke, Clive Owen, Bruce Willis",
+    "Plot": "An exploration of the dark and miserable Basin City and three of its residents, all of whom are caught up in violent corruption.",
+    "Language": "English",
+    "Country": "United States",
+    "Awards": "38 wins & 54 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNWE2YmYyYzQtNGMwMi00Yzk0LTk3ZTYtYTcxNmFjMDE1MGExXkEyXkFqcGc@._V1_QL75_UY562_CR10,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.0/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "76%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "74/100"
+      }
+    ],
+    "Metascore": "74",
+    "imdbRating": "8.0",
+    "imdbVotes": "824,648",
+    "imdbID": "tt0401792",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$74,103,820",
     "Production": "N/A",
     "Website": "N/A",
     "Response": "True"

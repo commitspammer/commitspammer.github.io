@@ -622,12 +622,6 @@
   },
   { "title": "Boss Nigger", "watched": true, "rating": 1, "id": "tt0072725" },
   {
-    "title": "Gayniggers from Outer Space",
-    "watched": false,
-    "rating": 0,
-    "id": "tt2222259"
-  },
-  {
     "title": "The American Society of Magical Negroes",
     "watched": false,
     "rating": 0,
@@ -914,7 +908,8 @@
   { "title": "The Amazing Digital Circus", "watched": false, "rating": 0, "id": "tt27610198" },
   { "title": "REC", "watched": true, "rating": 7.0, "id": "tt1038988" },
   { "title": "The Ladykillers", "watched": false, "rating": 0, "id": "tt0335245" },
-  { "title": "Corpse Bride", "watched": false, "rating": 0, "id": "tt0121164" },
+  { "title": "Corpse Bride", "watched": true, "rating": 9, "id": "tt0121164" },
   { "title": "Buddy", "watched": true, "rating": 7, "id": "tt37281055" },
-  { "title": "Wildwood", "watched": true, "rating": 9.9, "id": "tt2056785" }
+  { "title": "Wildwood", "watched": true, "rating": 9.9, "id": "tt2056785" },
+  { "title": "Sin City", "watched": false, "rating": 0, "id": "tt0401792" }
 ]
