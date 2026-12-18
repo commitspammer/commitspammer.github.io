@@ -911,5 +911,6 @@
   { "title": "Corpse Bride", "watched": true, "rating": 9, "id": "tt0121164" },
   { "title": "Buddy", "watched": true, "rating": 7, "id": "tt37281055" },
   { "title": "Wildwood", "watched": true, "rating": 9.9, "id": "tt2056785" },
-  { "title": "Sin City", "watched": false, "rating": 0, "id": "tt0401792" }
+  { "title": "Sin City", "watched": true, "rating": 8.7, "id": "tt0401792" },
+  { "title": "Tenet", "watched": false, "rating": 0, "id": "tt6723592" }
 ]
