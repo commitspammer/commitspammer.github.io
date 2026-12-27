@@ -113,13 +113,13 @@
   {
     "title": "Dune: Part One",
     "watched": true,
-    "rating": 7.9,
+    "rating": 8.0,
     "id": "tt1160419"
   },
   {
     "title": "Dune: Part Two",
     "watched": true,
-    "rating": 9.9,
+    "rating": 10,
     "id": "tt15239678"
   },
   {
@@ -912,5 +912,10 @@
   { "title": "Buddy", "watched": true, "rating": 7, "id": "tt37281055" },
   { "title": "Wildwood", "watched": true, "rating": 9.9, "id": "tt2056785" },
   { "title": "Sin City", "watched": true, "rating": 8.7, "id": "tt0401792" },
-  { "title": "Tenet", "watched": false, "rating": 0, "id": "tt6723592" }
+  { "title": "Tenet", "watched": false, "rating": 0, "id": "tt6723592" },
+  { "title": "Dune: Part Three", "watched": true, "rating": 7.0, "id": "tt34890576" },
+  { "title": "Clayface", "watched": true, "rating": 8.4, "id": "tt34890576" },
+  { "title": "Split", "watched": false, "rating": 0, "id": "tt4972582" },
+  { "title": "Ray Gunn", "watched": false, "rating": 0, "id": "tt18270542" },
+  { "title": "Ebenezer", "watched": false, "rating": 0, "id": "tt38773219" }
 ]
